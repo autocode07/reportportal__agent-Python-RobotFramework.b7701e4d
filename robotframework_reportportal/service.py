@@ -51,7 +51,7 @@ def to_epoch(date: Optional[str]) -> Optional[str]:
     return str(int(epoch_time * 1000))
 
 
-class RobotService(object):
+class RobotService():
     """Class represents service that sends Robot items to ReportPortal."""
 
     agent_name: str
