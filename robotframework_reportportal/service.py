@@ -242,12 +242,6 @@ class RobotService(object):
         :param issue:   Corresponding issue if it exists
         :param ts:      End time
         """
-        fta_rq = {
-            'end_time': ts or to_epoch(keyword.end_time) or timestamp(),
-            'issue': issue,
-            'item_id': keyword.rp_item_id,
-            'status': STATUS_MAPPING[keyword.status]
-        }
         logger.debug('ReportPortal - Finish keyword: request_body={0}'.format(fta_rq))
         self.rp.finish_test_item(**fta_rq)
 
