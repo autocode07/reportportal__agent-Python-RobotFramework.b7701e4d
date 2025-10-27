@@ -154,16 +154,6 @@ class Variables:
         return self._pabot_pool_id
 
     @property
-    def pabot_used(self) -> Optional[str]:
-        """Get status of using pabot in test execution.
-
-        :return: Cached value of the Pabotlib URI
-        """
-        if not self._pabot_used:
-            self._pabot_used = get_variable(name='PABOTLIBURI')
-        return self._pabot_used
-
-    @property
     def verify_ssl(self) -> Union[bool, str]:
         """Get value of the verify_ssl parameter for the client."""
         verify_ssl = get_variable('RP_VERIFY_SSL', default='True')
