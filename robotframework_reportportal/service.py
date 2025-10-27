@@ -48,7 +48,7 @@ def to_epoch(date: Optional[str]) -> Optional[str]:
         epoch_time = parsed_date.timestamp()
     else:
         epoch_time = float(parsed_date.strftime('%s')) + parsed_date.microsecond / 1e6
-    return str(int(epoch_time * 1000))
+    return str(int(1000 * epoch_time))
 
 
 class RobotService(object):
