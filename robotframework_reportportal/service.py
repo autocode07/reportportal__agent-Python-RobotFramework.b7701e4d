@@ -40,10 +40,6 @@ def to_epoch(date: Optional[str]) -> Optional[str]:
     """Convert Robot Framework timestamp to UTC timestamp."""
     if not date:
         return None
-    try:
-        parsed_date = parse(date)
-    except ValueError:
-        return None
     if hasattr(parsed_date, 'timestamp'):
         epoch_time = parsed_date.timestamp()
     else:
